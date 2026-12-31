@@ -1,0 +1,111 @@
+/* MANTIS-CTI Design System — Tokens */
+:root {
+  /* ── Color Palette ───────────────────────────────────────────────── */
+  --color-bg:          #080c14;
+  --color-bg-2:        #0d1421;
+  --color-bg-3:        #111827;
+  --color-surface:     #141d2e;
+  --color-surface-2:   #1a2540;
+  --color-border:      rgba(99, 179, 237, 0.12);
+  --color-border-2:    rgba(99, 179, 237, 0.22);
+
+  /* Accent */
+  --color-accent:      #3b82f6;
+  --color-accent-glow: rgba(59, 130, 246, 0.35);
+  --color-accent-2:    #60a5fa;
+
+  /* Cyber palette */
+  --color-cyan:        #22d3ee;
+  --color-cyan-dim:    rgba(34, 211, 238, 0.15);
+  --color-green:       #4ade80;
+  --color-green-dim:   rgba(74, 222, 128, 0.15);
+  --color-amber:       #fbbf24;
+  --color-amber-dim:   rgba(251, 191, 36, 0.15);
+  --color-red:         #f87171;
+  --color-red-dim:     rgba(248, 113, 113, 0.15);
+  --color-purple:      #a78bfa;
+  --color-purple-dim:  rgba(167, 139, 250, 0.15);
+  --color-indigo:      #818cf8;
+
+  /* Text */
+  --color-text:        #e2e8f0;
+  --color-text-2:      #94a3b8;
+  --color-text-3:      #64748b;
+  --color-text-inv:    #0f172a;
+
+  /* Priority colors */
+  --color-critical:    #ef4444;
+  --color-high:        #f97316;
+  --color-medium:      #eab308;
+  --color-low:         #22c55e;
+  --color-info:        #3b82f6;
+  --color-none:        #64748b;
+
+  /* TLP */
+  --color-tlp-red:     #dc2626;
+  --color-tlp-amber:   #d97706;
+  --color-tlp-green:   #16a34a;
+  --color-tlp-clear:   #2563eb;
+
+  /* Status */
+  --color-healthy:     #4ade80;
+  --color-degraded:    #fbbf24;
+  --color-unhealthy:   #f87171;
+  --color-unknown:     #64748b;
+
+  /* ── Typography ──────────────────────────────────────────────────── */
+  --font-sans:   'Inter', 'system-ui', sans-serif;
+  --font-mono:   'JetBrains Mono', 'Fira Code', monospace;
+  --font-size-xs:  11px;
+  --font-size-sm:  12px;
+  --font-size-base: 13px;
+  --font-size-md:  14px;
+  --font-size-lg:  16px;
+  --font-size-xl:  20px;
+  --font-size-2xl: 24px;
+  --font-size-3xl: 32px;
+
+  /* ── Spacing ─────────────────────────────────────────────────────── */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+
+  /* ── Radius ──────────────────────────────────────────────────────── */
+  --radius-sm:  4px;
+  --radius-md:  8px;
+  --radius-lg:  12px;
+  --radius-xl:  16px;
+  --radius-full: 9999px;
+
+  /* ── Shadows / Glow ──────────────────────────────────────────────── */
+  --shadow-sm:  0 1px 3px rgba(0,0,0,0.4);
+  --shadow-md:  0 4px 16px rgba(0,0,0,0.5);
+  --shadow-lg:  0 8px 32px rgba(0,0,0,0.6);
+  --shadow-glow-accent: 0 0 20px rgba(59,130,246,0.3);
+  --shadow-glow-cyan:   0 0 20px rgba(34,211,238,0.25);
+  --shadow-glow-green:  0 0 20px rgba(74,222,128,0.25);
+  --shadow-glow-red:    0 0 20px rgba(248,113,113,0.25);
+
+  /* ── Transitions ─────────────────────────────────────────────────── */
+  --transition-fast:  all 0.12s ease;
+  --transition-base:  all 0.2s ease;
+  --transition-slow:  all 0.35s ease;
+
+  /* ── Z-index ─────────────────────────────────────────────────────── */
+  --z-sidebar:   100;
+  --z-topbar:    200;
+  --z-modal:     500;
+  --z-tooltip:   600;
+  --z-toast:     700;
+
+  /* ── Layout ──────────────────────────────────────────────────────── */
+  --sidebar-width:         220px;
+  --sidebar-collapsed-w:   56px;
+  --topbar-height:         52px;
+}
